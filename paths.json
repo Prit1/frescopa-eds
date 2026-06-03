@@ -1,0 +1,21 @@
+{
+  "mappings": [
+    "/content/2026/23/daringhawk85917/:/",
+    "/content/2026/23/daringhawk85917/en/:/",
+    "/content/2026/23/daringhawk85917/en/locations/locationslist:/locations.json",
+    "/content/2026/23/daringhawk85917/es:/es",
+    "/content/2026/23/daringhawk85917/es/:/es/",
+    "/content/2026/23/daringhawk85917/fr:/fr",
+    "/content/2026/23/daringhawk85917/fr/:/fr/",
+    "/content/2026/23/daringhawk85917/jp:/jp",
+    "/content/2026/23/daringhawk85917/jp/:/jp/",
+    "/content/2026/23/daringhawk85917/configuration:/.helix/config.json",
+    "/content/2026/23/daringhawk85917/headers:/.helix/headers.json"
+  ],
+  "includes": [
+    "/content/2026/23/daringhawk85917/",
+    "/content/dam/2026/23/daringhawk85917/",
+    "/content/dam/formsanddocuments/",
+    "/content/forms/af/"
+  ]
+}
